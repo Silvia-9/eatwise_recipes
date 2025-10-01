@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Irish+Grover&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Alan+Sans:wght@300..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Mozilla+Headline:wght@200..700&display=swap" rel="stylesheet">
+    <script src="app.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <title>EatWise Recipes</title>
+</head>
+
+<body>
+    <header>
+        <h1>EatWise Recipes</h1>
+        <div>
+            <a href="">Recipes</a>
+            <a href="">Services</a>
+            <a href="">Contact</a>
+        </div>
+    </header>
+    <main>
+        <section>
+            <h2>Dashboard</h2>
+        </section>
+        <div class="charts-container" style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; margin-bottom: 30px;">
+            <div class="chart-item" style="width: 500px; height: 400px; display: flex; justify-content: center; align-items: center;">
+                <canvas id="myChart" style="width: 100%; height: 100%; max-width: 500px; max-height: 400px;"></canvas>
+            </div>
+            <div class="chart-item" style="width: 500px; height: 400px; display: flex; justify-content: center; align-items: center;">
+                <canvas id="timeChart" style="width: 100%; height: 100%; max-width: 500px; max-height: 400px;"></canvas>
+            </div>
+        </div>
+        <form >
+            <p>Recommend a new recipe</p>
+            <div class='form-row'>
+                <label for="name">Name of recipe:</label>
+                <input type="text" id="name" name="name">
+            </div >
+            <br>
+            <div class='form-row'>
+                <label for="cuisine">Cuisine type:</label>
+                <input type="text" id="cuisine" name="cuisine">
+            </div>
+            <br>
+            <div class='form-row'>
+                <label for="time">Cooking time:</label>
+                <input type="text" id="time" name="time">
+            </div>
+            <br>
+            <div class='form-row'>
+                <label for="ingredients">Ingredients (put new ingredients on new line):</label>
+                <textarea name="ingredients" id="ingredients"></textarea>
+            </div>
+            <br>
+            <div id='form-row'>
+                <label for="steps">Steps (each step on new line):</label>
+                <textarea name="steps" id="steps"></textarea>
+            </div>
+            <br>
+            <input type="submit" value="Add a new recipe" id="add-recipe">
+            <br>
+        </form>
+        <ul id="recipe-list">
+
+
+        </ul>
+    </main>
+    <footer>
+        <nav aria-label="Footer">
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="terms.html">Terms of Service</a>
+        </nav>
+        <p class="copyright">&copy; <span id="year">2025</span> Silvia Wu. All rights reserved.</p>
+    </footer>
+    <script>
+        // Keep footer year current automatically
+        (function () {
+            const el = document.getElementById('year');
+            if (el) { el.textContent = new Date().getFullYear(); }
+        })();
+    </script>
+</body>
+
+</html>

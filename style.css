@@ -1,0 +1,197 @@
+header {
+    background-color:#014313;
+    color: #C2514B;
+    padding: 10px 20px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    /* Keep the header on top */
+    display: flex;
+    justify-content: space-around;
+}
+
+
+body {
+    font-family: "Lexend";
+    margin: 0%;
+    background-color:#f3c5ff;
+    color: rgb(129, 28, 223);
+}
+
+
+footer {
+    background-color: #00611B;
+    color: black;
+    text-align: center;
+    padding: 10px 20px;
+    z-index: 1000;
+    /* Keep the footer on top */
+}
+
+/* Footer navigation links styling */
+footer nav a {
+    color: #FFD700;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 500;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+footer nav a:hover {
+    color: #FFA500;
+    text-decoration: underline;
+}
+
+/* Copyright text styling */
+footer .copyright {
+    color: #131dd7;
+    font-size: 2vh;
+    margin-top: 10px;
+    font-weight: 400;
+}
+
+
+h1 {
+    font-family: 'Irish Grover';
+    font-size: 3.5rem;
+}
+
+header a {
+    text-decoration: none;
+    color: rgb(247, 6, 154);
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    font-size: 3vh;
+
+}
+
+header a:hover {
+    text-decoration: underline;
+    color: #0072BB;
+}
+
+header div {
+    display: flex;
+    gap: 20px;
+}
+
+form {
+    width: 33%;
+    margin: 48px;
+}
+
+.form-row {
+    display: flex;
+    justify-content: space-between;
+}
+
+h2 {
+    margin: 30px;
+    font-family: "Alan Sans";
+    font-size: 5vh;
+    color: #43291F;
+}
+
+/* Chart container styling */
+#myChart {
+    margin: 30px auto;
+    display: block;
+    width: 95%;
+    max-width: 1200px;
+    height: 800px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    padding: 30px;
+    font-family: "Outfit";
+    image-rendering: crisp-edges; 
+}
+
+/* Recipe header styling - make recipe names prominent */
+h3 {
+    font-size: 4vh;
+    font-weight: bold;
+    color: #2661AD;
+    margin: 20px 0 10px 0;
+    border-bottom: 2px solid #E259A6;
+    padding-bottom: 8px;
+}
+
+/* Recipe content styling - smaller than headers */
+#recipe-list p {
+    font-size: 3vh;
+    margin: 8px 0;
+    color: rgb(12, 12, 12);
+}
+
+#recipe-list ul, #recipe-list ol {
+    font-size: 1.3vh;
+    margin: 10px 0;
+    padding-left: 20px;
+}
+
+/* Recipe ingredients (unordered lists) */
+#recipe-list ul li {
+    margin: 4px 0;
+    color: #d43845;
+    font-size: 1.8vh;
+    font-family: 'Mozilla Headline';
+    font-weight: 600;
+}
+
+/* Recipe steps (ordered lists) - different color */
+#recipe-list ol li {
+    margin: 4px 0;
+    color: rgb(11, 11, 11);
+    font-family: 'Mozilla Headline';
+    font-size: 2vh;
+    font-weight: 600;
+}
+
+/* Both charts with consistent white background styling */
+.chart-item {
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+    border: 2px solid #e9ecef;
+    padding: 15px;
+    width: 95%;
+    max-width: 1200px;
+    height: 800px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Both canvas elements with matching background pattern */
+#myChart, #timeChart {
+    background-image: linear-gradient(45deg, #ffffff 25%, transparent 25%), 
+                      linear-gradient(-45deg, #ffffff 25%, transparent 25%), 
+                      linear-gradient(45deg, transparent 75%, #ffffff 75%), 
+                      linear-gradient(-45deg, transparent 75%, #ffffff 75%);
+    background-size: 20px 20px;
+    background-position: 0 0, 0 10px, 10px -10px, -10px 0px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+@media screen and (max-width:600px) {
+    form {
+        width: 80%;
+        margin: 24px;
+    }
+    
+    .charts-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .chart-item {
+        width: 90% !important;
+        max-width: 400px;
+    }
+}
